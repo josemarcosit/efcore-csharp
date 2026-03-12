@@ -207,7 +207,7 @@ Otherwise, **direct DbContext usage is often simpler and more productive**.
 * ASP.NET Core
 * Entity Framework Core
 * Minimal APIs
-* Swagger / OpenAPI
+* Swagger
 * xUnit
 
 ---
