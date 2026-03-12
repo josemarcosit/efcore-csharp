@@ -1,0 +1,38 @@
+@efcore_csharp_HostAddress = https://localhost:5109
+
+GET {{efcore_csharp_HostAddress}}/v1/orders-legacy
+Accept: application/json
+
+###
+
+POST {{efcore_csharp_HostAddress}}/v1/orders-legacy
+Accept: application/json
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": "82a953c4-b4a3-412d-a323-0be0cdc20168",
+  "customerName": "Joao",
+  "total": 10,
+  "createdAt": "2026-03-12T01:13:25.078Z"
+}
+
+###
+
+
+GET {{efcore_csharp_HostAddress}}/v2/orders-modern
+Accept: application/json
+
+###
+
+
+POST {{efcore_csharp_HostAddress}}/v2/orders-modern
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": "2be4a18e-e1e8-4e87-be99-e171c736e522",
+  "customerName": "Joao",
+  "total": 10,
+  "createdAt": "2026-03-12T01:13:25.078Z"
+}

@@ -1,0 +1,91 @@
+# .NET / C#
+
+bin/
+obj/
+out/
+
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+
+.idea/
+*.sln.iml
+
+# VS Code
+
+.vscode/
+
+# Build results
+
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# NuGet
+
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Test results
+
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# EF Core
+
+Migrations/*.Designer.cs
+*.db
+*.sqlite
+*.sqlite3
+
+# ASP.NET
+
+appsettings.Development.json
+appsettings.Local.json
+
+# Logs
+
+logs/
+*.log
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Publish
+
+publish/
+artifacts/
+
+# Node (caso tenha frontend no repo)
+
+node_modules/
+dist/
+build/
+
+# Docker
+
+docker-compose.override.yml
+
+# Secrets
+
+secrets.json
+*.secrets
+
+# Temporary
+
+tmp/
+temp/

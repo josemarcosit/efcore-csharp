@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EFCore.Api/EFCore.Api.csproj" />
+  <Project Path="EFCore.Core/EFCore.Core.csproj" />
+  <Project Path="EFCore.Persistence/EFCore.Persistence.csproj" />
+  <Project Path="EFCore.Tests/EFCore.Tests.csproj" />
+</Solution>
